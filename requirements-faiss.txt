@@ -1,0 +1,3 @@
+# Optional: FAISS can be added for experimentation with larger collections.
+# The starter project uses normalized NumPy vectors for a lightweight, reliable local setup.
+faiss-cpu>=1.8.0

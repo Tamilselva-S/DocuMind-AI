@@ -1,0 +1,4 @@
+question,expected_answer,relevant_document,relevant_page,notes
+"What is the purpose of this document?","Replace with answer from your PDF","your_document.pdf","1","Example row; replace it"
+"What are the key requirements?","Replace with answer from your PDF","your_document.pdf","2","Example row; replace it"
+"What steps are described in the process?","Replace with answer from your PDF","your_document.pdf","3","Example row; replace it"

@@ -1,0 +1,5 @@
+streamlit>=1.36
+pypdf>=4.2
+sentence-transformers>=3.0
+numpy>=1.26
+requests>=2.31
